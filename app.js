@@ -5,7 +5,6 @@
   const state = {
     lang: localStorage.getItem("hlw_lang") || "zh",
     theme: localStorage.getItem("hlw_theme") || "light",
-    track: "all",
     projectCategory: "all",
     courseFilter: "all"
   };
@@ -21,8 +20,6 @@
     heroSubtitle: document.getElementById("heroSubtitle"),
     heroBio: document.getElementById("heroBio"),
     locationText: document.getElementById("locationText"),
-    trackBar: document.getElementById("trackBar"),
-    resumeGrid: document.getElementById("resumeGrid"),
     projectFilters: document.getElementById("projectFilters"),
     projectsGrid: document.getElementById("projectsGrid"),
     pubList: document.getElementById("pubList"),
@@ -79,71 +76,10 @@
   }
 
   function renderHeroTrack() {
-    const activeTrack = DATA.tracks.find((tr) => tr.id === state.track) || DATA.tracks[0];
+    const activeTrack = DATA.tracks[0];
     const isZh = state.lang === "zh";
     els.heroSubtitle.textContent = isZh ? activeTrack.subtitleZh : activeTrack.subtitleEn;
     els.heroBio.textContent = isZh ? activeTrack.bioZh : activeTrack.bioEn;
-  }
-
-  function renderTracksAndResumes() {
-    const isZh = state.lang === "zh";
-    els.trackBar.innerHTML = DATA.tracks
-      .map(
-        (tr) => `
-      <button
-        type="button"
-        role="tab"
-        aria-selected="${state.track === tr.id}"
-        class="track-btn ${state.track === tr.id ? "active" : ""}"
-        data-track="${tr.id}">
-        ${isZh ? tr.labelZh : tr.labelEn}
-      </button>`
-      )
-      .join("");
-
-    els.trackBar.querySelectorAll("[data-track]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.track = btn.getAttribute("data-track");
-        renderHeroTrack();
-        renderTracksAndResumes();
-        renderProjects();
-      });
-    });
-
-    els.resumeGrid.innerHTML = DATA.resumes
-      .map((res) => {
-        const isMatched = state.track === res.trackId;
-        const encodedFile = encodeURI(res.file);
-        return `
-        <article class="resume-card ${isMatched ? "highlighted" : ""}">
-          <div>
-            <div class="resume-card-top">
-              <span class="track-tag ${res.tagClass}">${isZh ? res.tagLabelZh : res.tagLabelEn}</span>
-              <span class="lang-badge">${isMatched ? `★ ${t("highlightedBadge")} · ` : ""}${res.langBadge}</span>
-            </div>
-            <h3>${isZh ? res.titleZh : res.titleEn}</h3>
-            <p>${isZh ? res.descZh : res.descEn}</p>
-            <div class="tag-list">
-              ${res.highlights.map((h) => `<span class="tag">${h}</span>`).join("")}
-            </div>
-          </div>
-          <div class="resume-actions">
-            <button type="button" class="btn-outline" data-preview-pdf="${encodedFile}" data-preview-title="${isZh ? res.titleZh : res.titleEn}">
-              👁️ ${t("previewPdf")}
-            </button>
-            <a class="btn-primary" href="${encodedFile}" download>
-              ⬇️ ${t("downloadPdf")}
-            </a>
-          </div>
-        </article>`;
-      })
-      .join("");
-
-    els.resumeGrid.querySelectorAll("[data-preview-pdf]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        openPdfModal(btn.getAttribute("data-preview-title"), btn.getAttribute("data-preview-pdf"));
-      });
-    });
   }
 
   function renderProjectFilters() {
@@ -178,21 +114,11 @@
       (p) => state.projectCategory === "all" || p.categories.includes(state.projectCategory)
     );
 
-    // Put track-matching projects first when a specific track is selected
-    if (state.track !== "all") {
-      items = [...items].sort((a, b) => {
-        const aMatch = a.tracks.includes(state.track) ? 0 : 1;
-        const bMatch = b.tracks.includes(state.track) ? 0 : 1;
-        return aMatch - bMatch;
-      });
-    }
-
     els.projectsGrid.innerHTML = items
       .map((p) => {
-        const dimmed = state.track !== "all" && !p.tracks.includes(state.track);
         const bullets = isZh ? p.bulletsZh : p.bulletsEn;
         return `
-        <article class="project-card ${dimmed ? "dimmed" : ""}">
+        <article class="project-card">
           <div>
             <div class="project-meta">
               <span class="project-period">${p.period}</span>
@@ -381,7 +307,6 @@
   function renderAll() {
     renderI18n();
     renderHeroTrack();
-    renderTracksAndResumes();
     renderProjectFilters();
     renderProjects();
     renderPublications();
