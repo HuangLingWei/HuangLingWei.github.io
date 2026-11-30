@@ -5,7 +5,6 @@
   const state = {
     lang: localStorage.getItem("hlw_lang") || "zh",
     theme: localStorage.getItem("hlw_theme") || "light",
-    projectCategory: "all",
     courseFilter: "all"
   };
 
@@ -19,7 +18,6 @@
     heroSubtitle: document.getElementById("heroSubtitle"),
     heroBio: document.getElementById("heroBio"),
     locationText: document.getElementById("locationText"),
-    projectFilters: document.getElementById("projectFilters"),
     projectsGrid: document.getElementById("projectsGrid"),
     pubList: document.getElementById("pubList"),
     eduSchool: document.getElementById("eduSchool"),
@@ -72,37 +70,9 @@
     els.heroBio.textContent = isZh ? activeTrack.bioZh : activeTrack.bioEn;
   }
 
-  function renderProjectFilters() {
-    const categories = [
-      { id: "all", label: t("filterAll") },
-      { id: "ai", label: t("filterAi") },
-      { id: "finance", label: t("filterFinance") },
-      { id: "system", label: t("filterSystem") }
-    ];
-
-    els.projectFilters.innerHTML = categories
-      .map(
-        (cat) => `
-      <button type="button" class="filter-pill ${state.projectCategory === cat.id ? "active" : ""}" data-cat="${cat.id}">
-        ${cat.label}
-      </button>`
-      )
-      .join("");
-
-    els.projectFilters.querySelectorAll("[data-cat]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.projectCategory = btn.getAttribute("data-cat");
-        renderProjectFilters();
-        renderProjects();
-      });
-    });
-  }
-
   function renderProjects() {
     const isZh = state.lang === "zh";
-    let items = DATA.projects.filter(
-      (p) => state.projectCategory === "all" || p.categories.includes(state.projectCategory)
-    );
+    const items = DATA.projects;
 
     els.projectsGrid.innerHTML = items
       .map((p) => {
@@ -285,7 +255,6 @@
   function renderAll() {
     renderI18n();
     renderHeroTrack();
-    renderProjectFilters();
     renderProjects();
     renderPublications();
     renderEducationAndCerts();
