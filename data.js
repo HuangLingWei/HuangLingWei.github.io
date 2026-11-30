@@ -2,7 +2,6 @@ window.RESUME_DATA = {
   profile: {
     nameZh: "黃齡緯",
     nameEn: "HUANG, LING-WEI",
-    photo: "../履歷/大頭貼.jpg",
     phone: "+886 978-505-357",
     email: "hlingwei0412@gmail.com",
     locationZh: "臺北市，臺灣",
@@ -21,7 +20,6 @@ window.RESUME_DATA = {
   ui: {
     zh: {
       navOverview: "總覽",
-      navResumes: "履歷版本",
       navProjects: "專案作品",
       navPubs: "學術發表",
       navEdu: "學歷與證照",
@@ -30,16 +28,6 @@ window.RESUME_DATA = {
       eyebrow: "NTUT 資訊與財金管理系 ’27 · GPA 3.55",
       copyEmail: "複製信箱",
       copiedEmail: "已複製信箱！",
-      kpi1Label: "專業履歷版本",
-      kpi2Label: "跨領域實作專案",
-      kpi3Label: "研討會論文發表",
-      kpi4Label: "隨機森林預測 R²",
-      resumesKicker: "MULTI-TRACK RESUME HUB",
-      resumesTitle: "我的所有履歷版本",
-      resumesDesc: "針對不同職缺方向整理了三份專屬履歷（數據與 AI、金融與量化、AI 課程助理）。點擊上方軌道即可即時切換網站重點，或直接線上預覽與下載原始 PDF。",
-      previewPdf: "線上預覽 PDF",
-      downloadPdf: "下載 PDF",
-      highlightedBadge: "目前對應軌道",
       projectsKicker: "PROJECTS & RESEARCH",
       projectsTitle: "專案實作與系統開發",
       projectsDesc: "涵蓋機器學習預測、生成式 AI 與最佳化系統、金融財務報表與杜邦分析、量化選股自動化，以及校園黑客松產品設計。",
@@ -73,7 +61,6 @@ window.RESUME_DATA = {
     },
     en: {
       navOverview: "Overview",
-      navResumes: "Resumes",
       navProjects: "Projects",
       navPubs: "Publications",
       navEdu: "Education",
@@ -82,16 +69,6 @@ window.RESUME_DATA = {
       eyebrow: "NTUT Information & Finance Management ’27 · GPA 3.55",
       copyEmail: "Copy Email",
       copiedEmail: "Email copied!",
-      kpi1Label: "Specialized Resumes",
-      kpi2Label: "Core Projects",
-      kpi3Label: "Conference Papers",
-      kpi4Label: "Random Forest Test R²",
-      resumesKicker: "MULTI-TRACK RESUME HUB",
-      resumesTitle: "All Resume Versions",
-      resumesDesc: "Three tailored resumes covering Data & AI Engineering, Finance & Quantitative Investing, and AI Teaching & Operations. Switch tracks below to refocus the portfolio or preview/download the original PDFs.",
-      previewPdf: "Preview PDF",
-      downloadPdf: "Download PDF",
-      highlightedBadge: "Active Track Match",
       projectsKicker: "PROJECTS & RESEARCH",
       projectsTitle: "Projects & Engineering Work",
       projectsDesc: "Spanning machine learning prediction, GenAI + constrained optimization systems, airline DuPont financial analysis, automated stock screening, and insurtech hackathon product design.",
@@ -161,51 +138,6 @@ window.RESUME_DATA = {
       subtitleEn: "Applied AI Facilitation · Technical Storytelling · 80+ Participant Event Ops",
       bioZh: "修習「應用人工智慧於教育大數據專題製作」（93 分）、「創新 AI 顧客關係管理」與「生成式 AI 的人文導論」，並取得 Google Data Analytics 與 IBM Prompt Engineering 證書。擅長將複雜演算法轉譯為清晰易讀的圖表與操作流程，並曾擔任大一班級代表及 80+ 人跨年級活動總召。",
       bioEn: "Completed AI-in-Education Big Data Projects (93), Innovative AI CRM, and Humanities Intro to GenAI, alongside Google Data Analytics and IBM Prompt Engineering certificates. Skilled at translating technical workflows into accessible visuals and leading 80+ participant department events and faculty-student coordination."
-    }
-  ],
-
-  resumes: [
-    {
-      id: "resume-data",
-      trackId: "data-ai",
-      file: "../履歷/Huang_Ling-Wei_Resume.pdf",
-      langBadge: "EN",
-      tagClass: "data",
-      tagLabelZh: "AI & 數據工程",
-      tagLabelEn: "Data & AI",
-      titleZh: "數據科學與 AI 工程履歷",
-      titleEn: "Tech, Data & GenAI Resume",
-      descZh: "完整呈現隨機森林薪資系統、LangChain 企業決策系統、Paytm/Khalti 用戶分群、法巴人壽黑客松、量化選股系統及兩篇 2026 研討會論文。",
-      descEn: "Highlights Random Forest salary estimation, LangChain decision-support system, Paytm/Khalti K-Means clustering, BNP hackathon, quant stock screener, and 2026 conference papers.",
-      highlights: ["Python / scikit-learn", "LangChain / Streamlit", "MS SQL Server / Flask", "ISNST & SLTM 2026"]
-    },
-    {
-      id: "resume-finance",
-      trackId: "finance",
-      file: "../履歷/Huang_Ling-Wei_Resume_Finance.pdf",
-      langBadge: "EN",
-      tagClass: "finance",
-      tagLabelZh: "金融與量化",
-      tagLabelEn: "Finance & Quant",
-      titleZh: "金融分析與量化投資履歷",
-      titleEn: "Finance & Quantitative Resume",
-      descZh: "以台灣航空三雄財報杜邦分析（ROE 拆解）為首，結合數位金融 LTV、美元利變壽險競品分析、量化選股系統與會計技術士／WorldQuant 經歷。",
-      descEn: "Leads with Taiwan airline FY2022–FY2024 DuPont ROE analysis, followed by digital wallet LTV, USD whole-life insurance comparison, quant stock screening, and accounting/WorldQuant credentials.",
-      highlights: ["DuPont ROE Analysis", "LTV & Micro-Lending", "Quant Stock Screener", "Accounting Certs & WorldQuant"]
-    },
-    {
-      id: "resume-teaching",
-      trackId: "teaching",
-      file: "../履歷/AI課程助理resume.pdf",
-      langBadge: "中文",
-      tagClass: "teaching",
-      tagLabelZh: "教學助理與營運",
-      tagLabelEn: "AI Assistant & Ops",
-      titleZh: "AI 課程助理與活動營運履歷",
-      titleEn: "AI Course Assistant & Operations CV",
-      descZh: "強調 AI 教育專題修課、Google Data Analytics 與 IBM Prompt Engineering 證書、Gemini/Copilot/NotebookLM 工作流整合與 80+ 人活動統籌溝通經驗。",
-      descEn: "Emphasizes AI-in-education coursework, Google Data Analytics & IBM Prompt Engineering certificates, GenAI productivity stack, and 80+ attendee mentorship event leadership.",
-      highlights: ["Google Data Analytics", "IBM Prompt Engineering", "80+ 人活動總召", "AI 工具鏈與教學輔助"]
     }
   ],
 

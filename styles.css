@@ -236,9 +236,7 @@ button {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 36px;
-  align-items: center;
+  grid-template-columns: 1fr;
 }
 
 .hero-eyebrow {
@@ -309,65 +307,6 @@ button {
   color: var(--accent);
 }
 
-.hero-photo-wrap {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
-.hero-photo {
-  width: 196px;
-  height: 240px;
-  object-fit: cover;
-  object-position: center top;
-  border-radius: var(--radius-lg);
-  border: 3px solid var(--surface);
-  box-shadow: var(--shadow-lg);
-  background: var(--bg-alt);
-}
-
-.gpa-badge {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 600;
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  color: var(--text-secondary);
-  box-shadow: var(--shadow-sm);
-}
-
-.kpi-strip {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
-  margin-top: 28px;
-}
-
-.kpi-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 16px 18px;
-  box-shadow: var(--shadow-sm);
-}
-
-.kpi-value {
-  font-family: var(--font-mono);
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--text);
-  line-height: 1.2;
-}
-
-.kpi-label {
-  font-size: 0.84rem;
-  color: var(--text-muted);
-  margin-top: 4px;
-}
-
 /* Sections */
 .section {
   padding: 52px 0;
@@ -410,122 +349,7 @@ button {
   max-width: 62ch;
 }
 
-/* Track Switcher & Resume Hub */
-.track-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 24px;
-}
-
-.track-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 16px;
-  border-radius: 12px;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--text-secondary);
-  transition: all 0.2s ease;
-}
-
-.track-btn:hover {
-  border-color: var(--accent);
-  color: var(--text);
-}
-
-.track-btn.active {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
-  box-shadow: var(--shadow-sm);
-}
-
-.resume-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
-
-.resume-card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  background: var(--surface);
-  border: 1.5px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 22px;
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-}
-
-.resume-card:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-md);
-}
-
-.resume-card.highlighted {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-soft), var(--shadow-md);
-}
-
-.resume-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-
-.lang-badge {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 700;
-  padding: 3px 9px;
-  border-radius: 6px;
-  background: var(--bg-alt);
-  color: var(--text-secondary);
-  border: 1px solid var(--border);
-}
-
-.track-tag {
-  font-size: 0.76rem;
-  font-weight: 700;
-  padding: 3px 10px;
-  border-radius: 999px;
-}
-
-.track-tag.data {
-  background: var(--accent-soft);
-  color: var(--accent);
-}
-
-.track-tag.finance {
-  background: var(--emerald-soft);
-  color: var(--emerald);
-}
-
-.track-tag.teaching {
-  background: var(--amber-soft);
-  color: var(--amber);
-}
-
-.resume-card h3 {
-  font-size: 1.08rem;
-  font-weight: 700;
-  margin-bottom: 8px;
-}
-
-.resume-card p {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  margin-bottom: 14px;
-}
-
+/* Tags */
 .tag-list {
   display: flex;
   flex-wrap: wrap;
@@ -541,21 +365,6 @@ button {
   background: var(--bg-alt);
   color: var(--text-secondary);
   border: 1px solid var(--border);
-}
-
-.resume-actions {
-  display: flex;
-  gap: 10px;
-  padding-top: 14px;
-  border-top: 1px solid var(--border);
-}
-
-.resume-actions .btn-outline,
-.resume-actions .btn-primary {
-  flex: 1;
-  justify-content: center;
-  padding: 8px 12px;
-  font-size: 0.85rem;
 }
 
 /* Filter Pills */
@@ -1034,7 +843,6 @@ button {
 
 /* Responsive */
 @media (max-width: 980px) {
-  .resume-grid,
   .skills-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -1050,14 +858,8 @@ button {
   .hero-grid {
     grid-template-columns: 1fr;
   }
-  .hero-photo-wrap {
-    order: -1;
-    align-items: flex-start;
-  }
-  .kpi-strip,
   .projects-grid,
   .pub-list,
-  .resume-grid,
   .skills-grid,
   .leadership-grid,
   .course-grid {
@@ -1068,9 +870,7 @@ button {
 /* Print Stylesheet */
 @media print {
   .site-header,
-  .track-bar,
   .filter-pills,
-  .resume-actions,
   .btn-detail,
   .modal-backdrop,
   .toast {
@@ -1083,7 +883,6 @@ button {
   .section {
     padding: 20px 0;
   }
-  .resume-card,
   .project-card,
   .pub-card,
   .panel,
