@@ -236,9 +236,7 @@ button {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 36px;
-  align-items: center;
+  grid-template-columns: 1fr;
 }
 
 .hero-eyebrow {
@@ -790,14 +788,6 @@ button {
 .modal-body {
   padding: 24px;
   overflow-y: auto;
-}
-
-.pdf-frame {
-  width: 100%;
-  height: 70vh;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  background: #ffffff;
 }
 
 .detail-section {
