@@ -392,11 +392,11 @@ window.RESUME_DATA = {
     { nameZh: "金融資料科學", nameEn: "Financial Data Science", score: "84", type: "fin" },
     { nameZh: "新興支付應用與產業發展", nameEn: "Emerging Payment Applications & Industry", score: "81", type: "fin" },
     { nameZh: "期貨與選擇權", nameEn: "Futures and Options", score: "80", type: "fin" },
-    { nameZh: "資料庫管理 (MS SQL Server)", nameEn: "Database Management (MS SQL Server)", score: "Core", type: "tech" },
-    { nameZh: "財務報表分析", nameEn: "Financial Statement Analysis", score: "Core", type: "fin" },
-    { nameZh: "系統分析與設計 / 管理資訊系統", nameEn: "System Analysis & Design / MIS", score: "Core", type: "tech" },
-    { nameZh: "創新 AI 顧客關係管理", nameEn: "Innovative AI Customer Relationship Mgmt", score: "Core", type: "tech" },
-    { nameZh: "生成式 AI 的人文導論", nameEn: "Humanities Intro to Generative AI", score: "Core", type: "tech" }
+    { nameZh: "資料庫管理 (MS SQL Server)", nameEn: "Database Management (MS SQL Server)", score: "69", type: "tech" },
+    { nameZh: "財務報表分析", nameEn: "Financial Statement Analysis", score: "71", type: "fin" },
+    { nameZh: "系統分析與設計 / 管理資訊系統", nameEn: "System Analysis & Design / MIS", score: "80", type: "tech" },
+    { nameZh: "創新 AI 顧客關係管理", nameEn: "Innovative AI Customer Relationship Mgmt", score: "80", type: "tech" },
+    { nameZh: "生成式 AI 的人文導論", nameEn: "Humanities Intro to Generative AI", score: "85", type: "tech" }
   ],
 
   certificatesOfficial: [
