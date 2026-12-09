@@ -499,6 +499,14 @@ button {
   border-top: 1px solid var(--border);
 }
 
+.project-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
 .project-footer .tag-list {
   margin-bottom: 0;
 }
