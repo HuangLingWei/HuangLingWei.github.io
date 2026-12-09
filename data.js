@@ -30,19 +30,20 @@ window.RESUME_DATA = {
       projectsTitle: "專案實作與系統開發",
       projectsDesc: "涵蓋機器學習預測、生成式 AI 與最佳化系統、金融財務報表與杜邦分析、量化選股自動化，以及校園黑客松產品設計。",
       viewDetail: "查看架構與細節",
+      viewProject: "開啟專案",
       pubsKicker: "PUBLICATIONS & PRESENTATIONS",
       pubsTitle: "學術發表與研討會",
       pubsDesc: "將生成式 AI 與 Google 路徑最佳化引擎整合於企業與物流決策系統，於 2026 年發表兩篇研討會論文。",
       eduKicker: "EDUCATION & CREDENTIALS",
       eduTitle: "學歷修課、證照與進修",
-      eduDesc: "結合資訊工程、資料科學與財務金融核心課程，並持續透過 Coursera 與 WorldQuant 深化實務能力。",
+      eduDesc: "結合資訊工程、資料科學與財務金融核心課程，並持續透過 Google、OpenAI、Anthropic 與 Coursera 課程深化實務能力。",
       courseworkTitle: "核心修課成績",
       courseAll: "全部",
       courseTech: "AI 與資訊",
       courseFin: "金融與財管",
       certsTitle: "專業證照與線上進修",
-      certGroupOfficial: "國家技術士與專業檢定",
-      certGroupOnline: "線上課程與量化學習",
+      certGroupOfficial: "專業證照與能力檢定",
+      certGroupOnline: "AI、資料與金融課程",
       skillsKicker: "SKILLS & LEADERSHIP",
       skillsTitle: "技術能力矩陣與校園領導",
       skillsDesc: "兼具資料建模、系統原型開發、財務分析與跨團隊溝通統籌經驗。",
@@ -64,19 +65,20 @@ window.RESUME_DATA = {
       projectsTitle: "Projects & Engineering Work",
       projectsDesc: "Spanning machine learning prediction, GenAI + constrained optimization systems, airline DuPont financial analysis, automated stock screening, and insurtech hackathon product design.",
       viewDetail: "Architecture & Details",
+      viewProject: "Visit Project",
       pubsKicker: "PUBLICATIONS & PRESENTATIONS",
       pubsTitle: "Publications & Conference Presentations",
       pubsDesc: "Research integrating Generative AI and Google Route Optimization API into enterprise decision-support systems, presented at two 2026 conferences.",
       eduKicker: "EDUCATION & CREDENTIALS",
       eduTitle: "Education, Coursework & Certificates",
-      eduDesc: "Interdisciplinary training across software engineering, data science, and corporate finance, supplemented by Coursera and WorldQuant.",
+      eduDesc: "Interdisciplinary training across software engineering, data science, and corporate finance, supplemented by courses from Google, OpenAI, Anthropic, and Coursera.",
       courseworkTitle: "Relevant Coursework",
       courseAll: "All",
       courseTech: "AI & Computing",
       courseFin: "Finance & Mgmt",
       certsTitle: "Certificates & Online Learning",
-      certGroupOfficial: "Official Certificates",
-      certGroupOnline: "Online Learning",
+      certGroupOfficial: "Professional Credentials & Competency Tests",
+      certGroupOnline: "AI, Data & Finance Courses",
       skillsKicker: "SKILLS & LEADERSHIP",
       skillsTitle: "Skills Matrix & Extracurricular Leadership",
       skillsDesc: "Combining data modeling, full-stack prototyping, financial statement analysis, and cross-team coordination.",
@@ -128,6 +130,39 @@ window.RESUME_DATA = {
   ],
 
   projects: [
+    {
+      id: "wealth-transfer",
+      tracks: ["finance", "data-ai"],
+      categories: ["finance", "ai", "system"],
+      period: "Dec 2026",
+      metric: "29 → 44 tests (+51.7%)",
+      titleZh: "世代財策師｜家族財富傳承規劃平台",
+      titleEn: "Wealth Transfer Planner | Family Wealth Planning Platform",
+      roleZh: "產品規劃與核心流程主導",
+      roleEn: "Product Planning & Core Workflow Lead",
+      url: "https://huanglingwei.github.io/Wealth_Transfer/site/",
+      bulletsZh: [
+        "界定家族傳承規劃的核心痛點與產品主軸，規劃系統架構、核心構想及使用者需求，並導入 AI-DLC 開發流程。",
+        "主導「家庭結構快篩」與「稅務／繼承法規動態試算」核心邏輯改版，並運用 AI 程式協作工具完成實作與驗收。",
+        "擴充自動化測試案例，由 29 項增加至 44 項（提升 51.7%）。"
+      ],
+      bulletsEn: [
+        "Defined the core family wealth-transfer problem and product direction, shaped the system architecture and user requirements, and introduced an AI-DLC development workflow.",
+        "Led redesigns of the family-structure screening and dynamic tax/inheritance-law simulation flows, using AI coding tools to implement and validate the changes.",
+        "Expanded automated test cases from 29 to 44, a 51.7% increase."
+      ],
+      detailZh: {
+        challenge: "家庭在面對財富傳承時，往往缺乏清晰的起步方式，也難以理解稅務與繼承安排的影響。",
+        approach: "規劃互動式家庭結構快篩與稅務／繼承法規動態試算流程，並以可查核的法稅依據呈現計算結果；主導核心需求、系統架構與流程改版。",
+        impact: "完成核心功能改版與驗收，將自動化測試案例由 29 項擴充至 44 項（提升 51.7%）。"
+      },
+      detailEn: {
+        challenge: "Families often lack a clear starting point for wealth-transfer planning and find the implications of tax and inheritance arrangements difficult to assess.",
+        approach: "Planned interactive family-structure screening and dynamic tax/inheritance-law simulations with traceable legal and tax references; led core requirements, architecture, and workflow revisions.",
+        impact: "Implemented and validated the core workflow updates, expanding automated test cases from 29 to 44 (a 51.7% increase)."
+      },
+      tags: ["AI-DLC", "Wealth Transfer", "Tax Simulation", "Requirements", "Automated Testing"]
+    },
     {
       id: "salary-estimation",
       tracks: ["data-ai", "finance", "teaching"],
@@ -366,47 +401,72 @@ window.RESUME_DATA = {
 
   certificatesOfficial: [
     {
-      nameZh: "中華民國技術士證 — 會計事務（丙級）",
-      nameEn: "ROC Technician Certificate in Accounting (Class C)",
+      nameZh: "中華民國技術士證 — 會計事務（資訊項，丙級）",
+      nameEn: "ROC Technician Class C: Accounting Affairs–Information",
       year: "2021"
     },
     {
       nameZh: "中華民國技術士證 — 電腦軟體應用（丙級）",
-      nameEn: "ROC Technician Certificate in Computer Software Application (Class C)",
+      nameEn: "ROC Technician Class C: Computer Software Application",
       year: "2022"
     },
     {
-      nameZh: "會計能力測驗 — 一級＆三級認證",
-      nameEn: "Accounting Competency Test — Level 1 & Level 3",
-      year: "2021 / 2023"
+      nameZh: "中華民國會計師公會全國聯合會 — 會計專業證書",
+      nameEn: "CPA Federation Professional Certificate in Accounting",
+      year: "2023"
+    },
+    {
+      nameZh: "會計能力測驗 — 一級",
+      nameEn: "Accounting Competency Test — Level 1",
+      year: "2023"
+    },
+    {
+      nameZh: "會計能力測驗 — 三級",
+      nameEn: "Accounting Competency Test — Level 3",
+      year: "2021"
+    },
+    {
+      nameZh: "企業管理能力測驗 — 二級",
+      nameEn: "Business Management Competency Test — Level 2",
+      year: "2023"
+    },
+    {
+      nameZh: "企業管理能力測驗 — 三級",
+      nameEn: "Business Management Competency Test — Level 3",
+      year: "2021"
     }
   ],
 
   certificatesOnline: [
     {
-      nameZh: "WorldQuant 量化研究線上學習",
-      nameEn: "WorldQuant Quantitative Research Learning",
-      year: "Quant"
+      nameZh: "Google Cloud — Introduction to Data Analytics in Google Cloud",
+      nameEn: "Google Cloud: Introduction to Data Analytics in Google Cloud",
+      year: "Dec 2026"
     },
     {
-      nameZh: "Coursera — Google Data Analytics（Foundations / Ask Questions / Prepare Data）",
-      nameEn: "Coursera: Google Data Analytics Specialization Modules",
-      year: "Data"
+      nameZh: "Coursera — Google Data Analytics（三門課程）",
+      nameEn: "Coursera: Google Data Analytics (3 courses)",
+      year: "Apr 2026"
     },
     {
-      nameZh: "Coursera — IBM Generative AI: Prompt Engineering Basics",
-      nameEn: "Coursera: IBM Generative AI: Prompt Engineering Basics",
+      nameZh: "OpenAI Academy — AI Foundations",
+      nameEn: "OpenAI Academy: AI Foundations",
+      year: "Dec 2026"
+    },
+    {
+      nameZh: "Anthropic Academy — 六門課程（含 Claude Code 101、AI Fluency、MCP）",
+      nameEn: "Anthropic Academy: 6 courses, including Claude Code 101, AI Fluency, and MCP",
+      year: "6 courses"
+    },
+    {
+      nameZh: "Coursera — IBM Generative AI",
+      nameEn: "Coursera: IBM Generative AI",
       year: "GenAI"
     },
     {
       nameZh: "Coursera — FinTech Risk Management",
       nameEn: "Coursera: FinTech Risk Management",
       year: "FinTech"
-    },
-    {
-      nameZh: "Coursera — Introduction to Portfolio Construction and Analysis with Python",
-      nameEn: "Coursera: Portfolio Construction and Analysis with Python",
-      year: "Quant"
     }
   ],
 

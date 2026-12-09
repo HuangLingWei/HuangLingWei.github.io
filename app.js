@@ -94,9 +94,12 @@
             <div class="tag-list">
               ${p.tags.slice(0, 4).map((tag) => `<span class="tag">${tag}</span>`).join("")}
             </div>
-            <button type="button" class="btn-detail" data-project-id="${p.id}">
-              ${t("viewDetail")} →
-            </button>
+            <div class="project-actions">
+              <button type="button" class="btn-detail" data-project-id="${p.id}">
+                ${t("viewDetail")} →
+              </button>
+              ${p.url ? `<a class="btn-detail" href="${p.url}" target="_blank" rel="noopener noreferrer">${t("viewProject")} ↗</a>` : ""}
+            </div>
           </div>
         </article>`;
       })
