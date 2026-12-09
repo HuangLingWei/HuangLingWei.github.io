@@ -158,17 +158,18 @@
       });
     });
 
-    const filteredCourses = DATA.coursework.filter(
-      (c) => state.courseFilter === "all" || c.type === state.courseFilter
-    );
+    const filteredCourses = DATA.coursework.filter((c) => {
+      const numericScore = Number(c.score);
+      return (
+        Number.isFinite(numericScore) &&
+        numericScore >= 75 &&
+        (state.courseFilter === "all" || c.type === state.courseFilter)
+      );
+    });
 
     els.courseGrid.innerHTML = filteredCourses
       .map((c) => {
-        const numericScore = Number(c.score);
-        const score =
-          Number.isFinite(numericScore) && numericScore >= 75
-            ? `<span class="course-score">${c.score}</span>`
-            : "";
+        const score = `<span class="course-score">${c.score}</span>`;
         return `
       <div class="course-item">
         <span>${isZh ? c.nameZh : c.nameEn}</span>
