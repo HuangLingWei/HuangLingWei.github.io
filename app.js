@@ -163,13 +163,18 @@
     );
 
     els.courseGrid.innerHTML = filteredCourses
-      .map(
-        (c) => `
+      .map((c) => {
+        const numericScore = Number(c.score);
+        const score =
+          Number.isFinite(numericScore) && numericScore >= 75
+            ? `<span class="course-score">${c.score}</span>`
+            : "";
+        return `
       <div class="course-item">
         <span>${isZh ? c.nameZh : c.nameEn}</span>
-        <span class="course-score">${c.score}</span>
+        ${score}
       </div>`
-      )
+      })
       .join("");
 
     els.certOfficialList.innerHTML = DATA.certificatesOfficial
