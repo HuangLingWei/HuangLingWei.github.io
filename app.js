@@ -25,6 +25,7 @@
     eduPeriod: document.getElementById("eduPeriod"),
     courseFilters: document.getElementById("courseFilters"),
     courseGrid: document.getElementById("courseGrid"),
+    certAwardList: document.getElementById("certAwardList"),
     certOfficialList: document.getElementById("certOfficialList"),
     certOnlineList: document.getElementById("certOnlineList"),
     skillsGrid: document.getElementById("skillsGrid"),
@@ -177,6 +178,16 @@
         ${score}
       </div>`
       })
+      .join("");
+
+    els.certAwardList.innerHTML = DATA.awards
+      .map(
+        (award) => `
+      <li class="cert-item">
+        <span>${isZh ? award.nameZh : award.nameEn}${award.url ? ` · <a class="award-link" href="${award.url}" target="_blank" rel="noopener noreferrer">${t("viewAward")} ↗</a>` : ""}</span>
+        <span class="cert-year">${award.year}</span>
+      </li>`
+      )
       .join("");
 
     els.certOfficialList.innerHTML = DATA.certificatesOfficial
