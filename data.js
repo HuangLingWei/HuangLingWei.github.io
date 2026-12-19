@@ -141,27 +141,32 @@ window.RESUME_DATA = {
       roleZh: "產品規劃與核心流程主導",
       roleEn: "Product Planning & Core Workflow Lead",
       url: "https://huanglingwei.github.io/Wealth_Transfer/site/",
+      extraUrl: "https://huanglingwei.github.io/Wealth_Transfer/dashboard/",
+      extraLabelZh: "顧問後台 Dashboard",
+      extraLabelEn: "Advisor Dashboard",
       bulletsZh: [
         "界定家族傳承規劃的核心痛點與產品主軸，規劃系統架構、核心構想及使用者需求，並導入 AI-DLC 開發流程。",
         "主導「家庭結構快篩」與「稅務／繼承法規動態試算」核心邏輯改版，並運用 AI 程式協作工具完成實作與驗收。",
-        "擴充自動化測試案例，由 29 項增加至 44 項（提升 51.7%）。"
+        "擴充自動化測試案例，由 29 項增加至 44 項（提升 51.7%）。",
+        "新增顧問 SaaS 後台 Dashboard：以 Vite 建置 15 頁分頁延遲載入介面，涵蓋營運總覽、家庭快篩、文件盤點、AI 法稅稽核與顧問試算沙盤，並沿用 115 年法稅引擎、特留分與個資遮罩規則。"
       ],
       bulletsEn: [
         "Defined the core family wealth-transfer problem and product direction, shaped the system architecture and user requirements, and introduced an AI-DLC development workflow.",
         "Led redesigns of the family-structure screening and dynamic tax/inheritance-law simulation flows, using AI coding tools to implement and validate the changes.",
-        "Expanded automated test cases from 29 to 44, a 51.7% increase."
+        "Expanded automated test cases from 29 to 44, a 51.7% increase.",
+        "Built an advisor SaaS dashboard: a 15-page, lazy-loaded Vite app covering operations overview, family screening, document intake, AI legal/tax audit, and an advisor simulation sandbox, reusing the 2026 (ROC 115) tax engine, forced-heirship, and PII-masking rules."
       ],
       detailZh: {
         challenge: "家庭在面對財富傳承時，往往缺乏清晰的起步方式，也難以理解稅務與繼承安排的影響。",
         approach: "規劃互動式家庭結構快篩與稅務／繼承法規動態試算流程，並以可查核的法稅依據呈現計算結果；主導核心需求、系統架構與流程改版。",
-        impact: "完成核心功能改版與驗收，將自動化測試案例由 29 項擴充至 44 項（提升 51.7%）。"
+        impact: "完成核心功能改版與驗收，將自動化測試案例由 29 項擴充至 44 項（提升 51.7%）；並上線 15 頁顧問後台 Dashboard，串接文件盤點、法稅稽核、試算沙盤與顧問覆核工作流。"
       },
       detailEn: {
         challenge: "Families often lack a clear starting point for wealth-transfer planning and find the implications of tax and inheritance arrangements difficult to assess.",
         approach: "Planned interactive family-structure screening and dynamic tax/inheritance-law simulations with traceable legal and tax references; led core requirements, architecture, and workflow revisions.",
-        impact: "Implemented and validated the core workflow updates, expanding automated test cases from 29 to 44 (a 51.7% increase)."
+        impact: "Implemented and validated the core workflow updates, expanding automated test cases from 29 to 44 (a 51.7% increase), and launched a 15-page advisor dashboard linking document intake, legal/tax audit, simulation sandbox, and advisor review."
       },
-      tags: ["AI-DLC", "Wealth Transfer", "Tax Simulation", "Requirements", "Automated Testing"]
+      tags: ["AI-DLC", "Wealth Transfer", "Tax Simulation", "SaaS Dashboard", "Vite", "Automated Testing"]
     },
     {
       id: "salary-estimation",
