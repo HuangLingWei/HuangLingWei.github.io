@@ -101,6 +101,7 @@
                 ${t("viewDetail")} →
               </button>
               ${p.url ? `<a class="btn-detail" href="${p.url}" target="_blank" rel="noopener noreferrer">${t("viewProject")} ↗</a>` : ""}
+              ${p.githubUrl ? `<a class="btn-detail" href="${p.githubUrl}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>` : ""}
               ${p.extraUrl ? `<a class="btn-detail" href="${p.extraUrl}" target="_blank" rel="noopener noreferrer">${state.lang === "en" ? p.extraLabelEn : p.extraLabelZh} ↗</a>` : ""}
             </div>
           </div>

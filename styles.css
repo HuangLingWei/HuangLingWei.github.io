@@ -843,6 +843,9 @@ button {
   .nav-links {
     display: none;
   }
+  .brand-sub {
+    display: none;
+  }
   .hero-grid {
     grid-template-columns: 1fr;
   }
@@ -852,6 +855,18 @@ button {
   .leadership-grid,
   .course-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  #brandName {
+    display: none;
+  }
+  .nav-inner {
+    gap: 10px;
+  }
+  .nav-actions {
+    gap: 6px;
   }
 }
 

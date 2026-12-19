@@ -27,7 +27,7 @@ window.RESUME_DATA = {
       eyebrow: "NTUT 資訊與財金管理系 · GPA 3.55",
       projectsKicker: "PROJECTS & RESEARCH",
       projectsTitle: "專案實作與系統開發",
-      projectsDesc: "涵蓋機器學習預測、生成式 AI 與最佳化系統、金融財務報表與杜邦分析、量化選股自動化，以及校園黑客松產品設計。",
+      projectsDesc: "涵蓋 Demo Day 第一名的家族資產傳承顧問平台、機器學習預測、生成式 AI 與最佳化系統、金融財務報表與杜邦分析、量化選股自動化，以及校園黑客松產品設計。",
       viewDetail: "查看架構與細節",
       viewProject: "開啟專案",
       pubsKicker: "PUBLICATIONS & PRESENTATIONS",
@@ -64,7 +64,7 @@ window.RESUME_DATA = {
       eyebrow: "NTUT Information & Finance Management · GPA 3.55",
       projectsKicker: "PROJECTS & RESEARCH",
       projectsTitle: "Projects & Engineering Work",
-      projectsDesc: "Spanning machine learning prediction, GenAI + constrained optimization systems, airline DuPont financial analysis, automated stock screening, and insurtech hackathon product design.",
+      projectsDesc: "Spanning a Demo Day–winning family wealth-transfer advisory platform, machine learning prediction, GenAI + constrained optimization systems, airline DuPont financial analysis, automated stock screening, and insurtech hackathon product design.",
       viewDetail: "Architecture & Details",
       viewProject: "Visit Project",
       pubsKicker: "PUBLICATIONS & PRESENTATIONS",
@@ -100,8 +100,8 @@ window.RESUME_DATA = {
       labelEn: "All-in-One Overview",
       subtitleZh: "資訊工程 × 財金管理 × 生成式 AI 應用",
       subtitleEn: "Information & Finance Management × Applied GenAI & Quantitative Data",
-      bioZh: "就讀於國立臺北科技大學資訊與財金管理系（GPA 3.55），專注於將機器學習、生成式 AI（LangChain / Gemini API）與財務金融分析落地為可運行的決策系統與自動化工作流。曾任畢業專題 PM 與前端開發、校園黑客松保險領域 PM，並於 2026 ISNST 與 SLTM 研討會發表論文。",
-      bioEn: "Undergraduate in Information and Finance Management at NTUT (GPA 3.55), bridging machine learning, Generative AI (LangChain / Gemini API), and financial analysis into production-ready decision systems and automated workflows. Experienced as a capstone PM & frontend developer, insurance hackathon product lead, and 2026 ISNST/SLTM conference co-author."
+      bioZh: "就讀於國立臺北科技大學資訊與財金管理系（GPA 3.55），專注於將機器學習、生成式 AI（LangChain / Gemini API）與財務金融分析落地為可運行的決策系統與自動化工作流。以「承典家族資產傳承顧問」榮獲跨校 AI × Web3 Demo Day 第一名；曾任畢業專題 PM 與前端開發、校園黑客松保險領域 PM，並於 2026 ISNST 與 SLTM 研討會發表論文。",
+      bioEn: "Undergraduate in Information and Finance Management at NTUT (GPA 3.55), bridging machine learning, Generative AI (LangChain / Gemini API), and financial analysis into production-ready decision systems and automated workflows. Won 1st Place at a cross-university AI × Web3 Demo Day with the Wealth Transfer advisory platform; also a capstone PM & frontend developer, insurance hackathon product lead, and 2026 ISNST/SLTM conference co-author."
     },
     {
       id: "data-ai",
@@ -175,6 +175,7 @@ window.RESUME_DATA = {
     },
     {
       id: "salary-estimation",
+      githubUrl: "https://github.com/HuangLingWei/Global-Placement-Salary-Prediction-System",
       tracks: ["data-ai", "finance", "teaching"],
       categories: ["ai", "system"],
       period: "Feb 2026 – Jun 2026",
@@ -207,6 +208,7 @@ window.RESUME_DATA = {
     },
     {
       id: "genai-dss",
+      githubUrl: "https://github.com/HuangLingWei/Google-Route-Optimization-API-and-Generative-AI",
       tracks: ["data-ai", "teaching"],
       categories: ["ai", "system"],
       period: "Graduation Project · 2026",
@@ -271,6 +273,7 @@ window.RESUME_DATA = {
     },
     {
       id: "south-asia-fintech",
+      githubUrl: "https://github.com/HuangLingWei/Digital_Wallet_LTV_Full_Research",
       tracks: ["data-ai", "finance"],
       categories: ["ai", "finance"],
       period: "Feb 2026 – Jun 2026",
@@ -335,6 +338,7 @@ window.RESUME_DATA = {
     },
     {
       id: "quant-screener",
+      githubUrl: "https://github.com/HuangLingWei/daily-stock-bot",
       tracks: ["data-ai", "finance"],
       categories: ["finance", "system"],
       period: "Personal Project · Self-initiated",
