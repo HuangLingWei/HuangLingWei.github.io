@@ -137,7 +137,7 @@ window.RESUME_DATA = {
       period: "Dec 2026",
       metric: "29 → 44 tests (+51.7%)",
       titleZh: "承典｜家族資產傳承顧問平台",
-      titleEn: "Chengdian Wealth Transfer | Family Wealth Transfer Advisory Platform",
+      titleEn: "Wealth Transfer | Family Wealth Transfer Advisory Platform",
       roleZh: "產品規劃與核心流程主導",
       roleEn: "Product Planning & Core Workflow Lead",
       url: "https://huanglingwei.github.io/Wealth_Transfer/site/",
