@@ -503,7 +503,7 @@ window.RESUME_DATA = {
     {
       titleZh: "AI 協作工具與語言能力",
       titleEn: "AI Productivity & Languages",
-      items: ["ChatGPT / NotebookLM / Copilot", "Notion / Google Workspace / MS Office", "資訊彙整與流程梳理", "Mandarin Chinese (Native)", "English (Advanced)", "Hokkien (Fluent)"]
+      items: ["ChatGPT / NotebookLM / Copilot", "Notion / Google Workspace / MS Office", { zh: "資訊彙整與流程梳理", en: "Information Synthesis & Process Mapping" }, "Mandarin Chinese (Native)", "English (Advanced)", "Hokkien (Fluent)"]
     }
   ],
 
