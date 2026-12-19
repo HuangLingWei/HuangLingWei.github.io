@@ -25,6 +25,7 @@
     eduPeriod: document.getElementById("eduPeriod"),
     courseFilters: document.getElementById("courseFilters"),
     courseGrid: document.getElementById("courseGrid"),
+    certAwardList: document.getElementById("certAwardList"),
     certOfficialList: document.getElementById("certOfficialList"),
     certOnlineList: document.getElementById("certOnlineList"),
     skillsGrid: document.getElementById("skillsGrid"),
@@ -99,6 +100,7 @@
                 ${t("viewDetail")} →
               </button>
               ${p.url ? `<a class="btn-detail" href="${p.url}" target="_blank" rel="noopener noreferrer">${t("viewProject")} ↗</a>` : ""}
+              ${p.extraUrl ? `<a class="btn-detail" href="${p.extraUrl}" target="_blank" rel="noopener noreferrer">${state.lang === "en" ? p.extraLabelEn : p.extraLabelZh} ↗</a>` : ""}
             </div>
           </div>
         </article>`;
@@ -176,6 +178,16 @@
         ${score}
       </div>`
       })
+      .join("");
+
+    els.certAwardList.innerHTML = DATA.awards
+      .map(
+        (award) => `
+      <li class="cert-item">
+        <span>${isZh ? award.nameZh : award.nameEn}${award.url ? ` · <a class="award-link" href="${award.url}" target="_blank" rel="noopener noreferrer">${t("viewAward")} ↗</a>` : ""}</span>
+        <span class="cert-year">${award.year}</span>
+      </li>`
+      )
       .join("");
 
     els.certOfficialList.innerHTML = DATA.certificatesOfficial
