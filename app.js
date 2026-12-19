@@ -220,7 +220,7 @@
       <div class="skill-box">
         <h3>${isZh ? grp.titleZh : grp.titleEn}</h3>
         <div class="tag-list" style="margin-bottom:0;">
-          ${grp.items.map((item) => `<span class="tag">${item}</span>`).join("")}
+          ${grp.items.map((item) => `<span class="tag">${typeof item === "string" ? item : isZh ? item.zh : item.en}</span>`).join("")}
         </div>
       </div>`
       )
