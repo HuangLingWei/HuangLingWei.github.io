@@ -3,7 +3,7 @@
   if (!DATA) return;
 
   const state = {
-    lang: localStorage.getItem("hlw_lang") || "zh",
+    lang: localStorage.getItem("hlw_lang") || "en",
     theme: localStorage.getItem("hlw_theme") || "light",
     courseFilter: "all"
   };

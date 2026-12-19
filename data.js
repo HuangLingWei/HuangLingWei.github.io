@@ -2,7 +2,6 @@ window.RESUME_DATA = {
   profile: {
     nameZh: "黃齡緯",
     nameEn: "HUANG, LING-WEI",
-    phone: "+886 978-505-357",
     email: "hlingwei0412@gmail.com",
     locationZh: "臺北市，臺灣",
     locationEn: "Taipei, Taiwan",
