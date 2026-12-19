@@ -145,10 +145,7 @@ window.RESUME_DATA = {
       roleEn: "Product Planning & Core Workflow Lead",
       awardZh: "跨校 AI × Web3 專案共學 Demo Day 第一名",
       awardEn: "1st Place, Cross-University AI × Web3 Demo Day",
-      url: "https://huanglingwei.github.io/Wealth_Transfer/site/",
-      extraUrl: "https://huanglingwei.github.io/Wealth_Transfer/dashboard/",
-      extraLabelZh: "顧問後台 Dashboard",
-      extraLabelEn: "Advisor Dashboard",
+      url: "https://huanglingwei.github.io/Wealth_Transfer/dashboard/",
       bulletsZh: [
         "界定家族傳承規劃的核心痛點與產品主軸，規劃系統架構、核心構想及使用者需求，並導入 AI-DLC 開發流程。",
         "主導「家庭結構快篩」與「稅務／繼承法規動態試算」核心邏輯改版，並運用 AI 程式協作工具完成實作與驗收。",
