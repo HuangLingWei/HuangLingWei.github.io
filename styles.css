@@ -464,6 +464,17 @@ button {
   margin-bottom: 12px;
 }
 
+.project-award {
+  display: inline-block;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--amber);
+  background: var(--amber-soft);
+  padding: 3px 10px;
+  border-radius: 6px;
+  margin: -4px 0 14px;
+}
+
 .project-bullets {
   list-style: none;
   display: flex;

@@ -87,6 +87,7 @@
             </div>
             <h3 class="project-title">${isZh ? p.titleZh : p.titleEn}</h3>
             <div class="project-role">${isZh ? p.roleZh : p.roleEn}</div>
+            ${p.awardZh ? `<div class="project-award">🏆 ${isZh ? p.awardZh : p.awardEn}</div>` : ""}
             <ul class="project-bullets">
               ${bullets.map((b) => `<li>${b}</li>`).join("")}
             </ul>
@@ -246,6 +247,7 @@
         <span class="project-role" style="margin:0;">${isZh ? proj.roleZh : proj.roleEn} · ${proj.period}</span>
         <span class="metric-pill">${proj.metric}</span>
       </div>
+      ${proj.awardZh ? `<div class="project-award">🏆 ${isZh ? proj.awardZh : proj.awardEn}</div>` : ""}
       <div class="detail-section">
         <h4>${t("modalChallenge")}</h4>
         <p>${detail.challenge}</p>
